@@ -113,11 +113,6 @@
 
 /* AI assisted Code end ------------------------------------------------------- */
 
-.hero {
-  max-width: 1300px;
-  align-items: center;
-}
-
 .section-hero-btns {
   gap: 1rem;
 }
@@ -149,6 +144,34 @@
 /* ***************************************About Section************************************** */
 .section-about {
   padding-top: 9rem;
+  padding: 64px;
+  border-bottom: solid 1px #00000033;
+}
+
+.about-font {
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.6;
+  padding-bottom: 5rem;
+  text-wrap: balance;
+}
+
+.about-lead {
+  display: block; /* puts the sentence on its own line */
+  margin-bottom: 16px;
+  font-size: 28px;
+  line-height: 1.4;
+  color: #222;
+  text-wrap: balance;
+}
+
+.about-lead strong {
+  font-weight: 700;
+  color: #1447e6;
+}
+
+.reach-out-strong {
+  font-weight: 700;
 }
 
 /* ***************************************Services Section************************************** */
