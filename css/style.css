@@ -176,22 +176,84 @@
 
 /* ***************************************Services Section************************************** */
 .section-services {
-  padding-top: 9.6rem;
+  padding-top: 9rem;
+  padding: 64px;
+  border-bottom: solid 1px #00000033;
+}
+
+.section-services .grid {
+  grid-auto-rows: auto; /* each row fits its own tallest card */
 }
 
 .service-dropdown ul {
   display: inline-block;
   text-align: left;
+  list-style: none;
+  margin-top: 16px;
+  margin-bottom: 24px; /* gap above the button on the tallest card */
 }
 
-.section-services .grid {
-  grid-auto-rows: 1fr; /* every row is as tall as the tallest one */
+.service-dropdown li + li {
+  margin-top: 10px; /* space between links */
+}
+
+.service-dropdown a {
+  color: #333;
+  font-size: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.25s;
+}
+
+.service-dropdown li:hover a,
+.service-dropdown li:focus-within a {
+  color: #1447e6;
 }
 
 .service-dropdown {
+  display: flex; /* stacks title, text, list and button... */
+  flex-direction: column; /* ...from top to bottom */
+  align-items: center; /* keeps everything centered */
+  border-top: 1px solid #000;
   padding: 32px;
   border-radius: 12px;
   box-shadow: 0 1rem 1rem rgba(0, 0, 0, 0.25);
+}
+
+.service-dropdown .orange-icon {
+  display: inline-block; /* rotation needs a block-type box */
+  vertical-align: middle; /* lines it up with the text */
+  transition: transform 0.4s ease;
+}
+
+.service-dropdown li:hover .orange-icon,
+.service-dropdown li:focus-within .orange-icon {
+  transform: rotate(180deg);
+}
+
+.service-dropdown .btn {
+  margin-top: auto; /* pushes the button to the bottom of the card */
+}
+
+/* ---------- Featured card (Mobile Notary): full width ---------- */
+.service-featured {
+  grid-column: 1 / -1; /* spans every column of the grid */
+}
+
+.service-featured p {
+  max-width: 900px; /* keeps the description from stretching too wide */
+}
+
+.service-featured ul {
+  display: grid;
+  grid-template-rows: repeat(3, auto); /* 3 links per column... */
+  grid-auto-flow: column; /* ...filling top to bottom, then the next column */
+  column-gap: 48px;
+  row-gap: 10px;
+}
+
+.service-featured li + li {
+  margin-top: 0; /* row-gap handles the spacing here */
 }
 
 /* ***************************************Service Areas Section************************************** */

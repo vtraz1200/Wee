@@ -295,3 +295,12 @@ make changes in the blank areas (btn) */
   border-radius: 2px;
   background-color: #1447e6;
 }
+
+.margin-bottom-space {
+  margin-bottom: 2rem;
+}
+
+.orange-icon {
+  color: #fa6a03;
+  font-size: 30px;
+}
