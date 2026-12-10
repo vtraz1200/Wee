@@ -304,3 +304,30 @@ make changes in the blank areas (btn) */
   color: #fa6a03;
   font-size: 30px;
 }
+
+.bold-font-color-orange {
+  color: #fa6a03;
+  font-weight: 700;
+}
+
+.text-narrow {
+  /* max-width: 400px; */
+  margin-left: auto;
+  margin-right: auto;
+  text-wrap: balance; /* evens out the line lengths */
+}
+
+.section-intro {
+  max-width: 800px;
+  margin: 0 auto 48px; /* centered, with space before the cards */
+  font-size: 20px;
+  line-height: 1.6;
+  color: #222; /* a little darker than your body text */
+  text-align: center;
+  text-wrap: balance;
+}
+
+.section-intro strong {
+  font-weight: 700;
+  color: #1447e6; /* your brand blue */
+}

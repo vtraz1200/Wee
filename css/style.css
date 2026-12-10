@@ -259,8 +259,15 @@
 /* ***************************************Service Areas Section************************************** */
 .section-service-areas {
   padding-top: 9rem;
+  padding: 64px;
+  border-bottom: solid 1px #00000033;
 }
 
+.section-service-areas .split-img-box {
+  margin-top: 2rem;
+  width: 360px; /* shrink the box to fit the single photo */
+  justify-self: center; /* center the box in its grid column */
+}
 /* ***************************************Booking Section************************************** */
 
 .section-booking {
